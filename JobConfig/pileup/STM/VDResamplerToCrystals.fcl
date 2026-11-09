@@ -36,7 +36,7 @@
 # ------------------------------------------------------------------------------------------------
 # Services.Sim = Services.Core + Services.SimOnly, <actual value> -> <used element name>:
 #   default_message                                              -> services.message
-#   "Offline/Mu2eG4/geom/geom_common.txt"                        -> services.GeometryService.inputFile
+#   "Offline/GeometryService/geom/geom_common.txt"                        -> services.GeometryService.inputFile
 #   "Offline/GlobalConstantsService/data/globalConstants_01.txt" -> services.GlobalConstantsService.inputFile
 #   DbEmpty, Proditions                                          -> services.DbService, services.ProditionsService
 #   "MixMaxRng"                                                  -> services.RandomNumberGenerator.defaultEngineKind

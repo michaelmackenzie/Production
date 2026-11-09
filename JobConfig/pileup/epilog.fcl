@@ -14,4 +14,4 @@ physics.producers.g4run.Mu2eG4CommonCut:{
   ]
 }
 # restricted BField for efficiency
-services.GeometryService.bFieldFile : "Offline/Mu2eG4/geom/bfgeom_no_tsu_ps_v01.txt"
+services.GeometryService.bFieldFile : "Offline/GeometryService/geom/bfgeom_no_tsu_ps_v01.txt"

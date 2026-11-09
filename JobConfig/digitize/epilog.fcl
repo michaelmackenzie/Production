@@ -6,7 +6,7 @@ physics.producers.CrvPhotons.crvStepProcessNames : [ "" ]
 # digitization needs seeds
 services.SeedService.baseSeed : @local::Common.BaseSeed
 # minimal BField map
-services.GeometryService.bFieldFile     : "Offline/Mu2eG4/geom/bfgeom_reco_v01.txt"
+services.GeometryService.bFieldFile     : "Offline/GeometryService/geom/bfgeom_reco_v01.txt"
 # setup proditions; as new proditions are added to the database this file MUST be updated or reco won't see them
 services.ProditionsService.alignedTracker.useDb: true
 services.ProditionsService.alignedTracker.verbose: 0

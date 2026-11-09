@@ -166,8 +166,8 @@ physics.producers.CrvCoincidenceClusterFinder.sectorConfig:
         }
       ]
 
-services.GeometryService.inputFile: "Offline/Mu2eG4/geom/geom_Wideband4modules_v2.txt"
-services.GeometryService.bFieldFile: "Offline/Mu2eG4/geom/bfgeom_no_field.txt"
+services.GeometryService.inputFile: "Offline/GeometryService/geom/geom_Wideband4modules_v2.txt"
+services.GeometryService.bFieldFile: "Offline/GeometryService/geom/bfgeom_no_field.txt"
 services.DbService.textFile : ["Offline/CRVConditions/data/status_wideband4modules.txt","Offline/CRVConditions/data/photonyield_wideband4modules.txt", "Offline/CRVConditions/data/calib_wideband4modules.txt"]
 
 services.SeedService.baseSeed : @local::Common.BaseSeed

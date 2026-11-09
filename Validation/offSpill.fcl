@@ -58,4 +58,4 @@ physics.producers.KKCHmu.FitSettings.MinDomainTimeStep       : 0.03
 physics.producers.KKCHmu.ExtensionSettings.MinDomainTimeStep : 0.03
 physics.producers.KKCHmu.FitSettings.DomainMargin            : 0.0
 physics.producers.KKCHmu.ExtensionSettings.DomainMargin      : 0.0
-services.GeometryService.bFieldFile : "Offline/Mu2eG4/geom/bfgeom_v01_minfield.txt"
+services.GeometryService.bFieldFile : "Offline/GeometryService/geom/bfgeom_v01_minfield.txt"

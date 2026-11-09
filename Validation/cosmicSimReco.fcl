@@ -104,7 +104,7 @@ physics.producers.FindMCPrimary.PrimaryGenIds: ["CosmicCRY"]
 physics.producers.EWMProducer.SpillType : 0
 # override the Untriggered filter to just prescale
 # nofield geometry
-services.GeometryService.bFieldFile : "Offline/Mu2eG4/geom/bfgeom_no_field.txt"
+services.GeometryService.bFieldFile : "Offline/GeometryService/geom/bfgeom_no_field.txt"
 # print summaries
 services.scheduler.wantSummary: true
 services.TimeTracker.printSummary: true

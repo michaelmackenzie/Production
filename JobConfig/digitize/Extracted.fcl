@@ -6,6 +6,6 @@ physics.filters : { @table::physics.filters @table::Trig_extrPosMenuPSConfig }
 physics.trigger_paths : ["DigitizePath", @sequence::physics.TriggerableBits, @sequence::Trig_extrPosMenu.trigger_paths]
 
 # use extracted geometry
-services.GeometryService.inputFile: "Offline/Mu2eG4/geom/geom_common_extracted.txt"
+services.GeometryService.inputFile: "Offline/GeometryService/geom/geom_common_extracted.txt"
 # override CRV lookup tables, photon yields, etc. for the extracted position
 #include "Offline/CRVResponse/fcl/epilog_extracted.fcl"

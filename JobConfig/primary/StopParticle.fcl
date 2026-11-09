@@ -38,4 +38,4 @@ physics.producers.g4run.inputs: {
 }
 
 # use reduced BField for these jobs
-services.GeometryService.bFieldFile : "Offline/Mu2eG4/geom/bfgeom_no_tsu_ps_v01.txt"
+services.GeometryService.bFieldFile : "Offline/GeometryService/geom/bfgeom_no_tsu_ps_v01.txt"

@@ -7,7 +7,7 @@
 # default applies to bare running only.
 #
 #include "Production/JobConfig/recoMC/NoField.fcl"
-services.GeometryService.inputFile  : "Offline/Mu2eG4/geom/geom_run1_b_v40.txt"
+services.GeometryService.inputFile  : "Offline/GeometryService/geom/geom_run1_b_v40.txt"
 #include "Offline/CRVReco/fcl/epilog_extracted.fcl"
 
 services.DbService.purpose: Sim_best

@@ -13,4 +13,4 @@ physics.producers.generate : {
 }
 outputs.PrimaryOutput.fileName : "dts.owner.CosmicCORSIKAExtracted.version.sequencer.art"
 services.GeometryService.inputFile: "Production/JobConfig/cosmic/geom_cosmic_extracted.txt"
-services.GeometryService.bFieldFile: "Offline/Mu2eG4/geom/bfgeom_no_field.txt"
+services.GeometryService.bFieldFile: "Offline/GeometryService/geom/bfgeom_no_field.txt"

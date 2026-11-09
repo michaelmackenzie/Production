@@ -82,7 +82,7 @@ physics.producers.g4run.SDConfig.enableSD: [ virtualdetector ] # only VDs are ac
 #include "Production/JobConfig/common/epilog.fcl"
 
 # restricted BField for efficiency
-services.GeometryService.bFieldFile : "Offline/Mu2eG4/geom/bfgeom_no_tsu_ps_v01.txt"
+services.GeometryService.bFieldFile : "Offline/GeometryService/geom/bfgeom_no_tsu_ps_v01.txt"
 
 # the following is overwritten by generate_fcl
 services.SeedService.baseSeed : @local::Common.BaseSeed

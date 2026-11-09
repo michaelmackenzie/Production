@@ -12,7 +12,7 @@ EVENTS=""                # events per job
 # Optional parameters
 FLAT=""
 PDG=11                   # pdgId for flat spectrum (default 11)
-FIELD="Offline/Mu2eG4/geom/bfgeom_no_tsu_ps_v01.txt"  # optional field map override
+FIELD="Offline/GeometryService/geom/bfgeom_no_tsu_ps_v01.txt"  # optional field map override
 STARTMOM=0               # for flat spectrum
 ENDMOM=110               # for flat spectrum
 OWNER="mu2e"

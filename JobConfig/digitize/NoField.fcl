@@ -20,7 +20,7 @@ physics.producers.CrvSiPMCharges.ThermalRate : 0
 # same for calorimeter
 physics.producers.CaloDigiMaker.addNoise : false
 # no-field
-services.GeometryService.bFieldFile: "Offline/Mu2eG4/geom/bfgeom_no_field.txt"
+services.GeometryService.bFieldFile: "Offline/GeometryService/geom/bfgeom_no_field.txt"
 # allow infinite momemtum
 physics.filters.TriggerableLH.MaxParticleMom : 1e10
 physics.filters.TriggerableLHPrescale.prescaleFactor : 10 # only record 10% of triggerable tracks

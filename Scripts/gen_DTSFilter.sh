@@ -38,7 +38,7 @@ DBVERSION=""
 MERGE="10"
 OWNER=mu2e
 SAMOPT="-f --schema=root"
-FIELD="Offline/Mu2eG4/geom/bfgeom_no_tsu_ps_v01.txt" #optional (for changing field map)
+FIELD="Offline/GeometryService/geom/bfgeom_no_tsu_ps_v01.txt" #optional (for changing field map)
 OUTDESC=""
 DSTEPS=""
 CAT=""

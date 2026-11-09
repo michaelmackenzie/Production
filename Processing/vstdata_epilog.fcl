@@ -16,5 +16,5 @@ services.DbService.version : v1_3
 services.DbService.dbName : "mu2e_conditions_prd"
 services.DbService.verbose : 3
 
-services.GeometryService.inputFile : "Offline/Mu2eG4/geom/geom_common_trackerVST.txt"
+services.GeometryService.inputFile : "Offline/GeometryService/geom/geom_common_trackerVST.txt"
 

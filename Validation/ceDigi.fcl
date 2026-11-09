@@ -6,7 +6,7 @@ services.TimeTracker.printSummary: true
 
 services.SeedService.baseSeed: 8
 
-services.GeometryService.inputFile : "Offline/Mu2eG4/geom/geom_common_current.txt"
+services.GeometryService.inputFile : "Offline/GeometryService/geom/geom_common_current.txt"
 
 # file produced by ceSteps.fcl
 source.fileNames : [ "dts.owner.ceSteps.dsconf.seq.art" ]

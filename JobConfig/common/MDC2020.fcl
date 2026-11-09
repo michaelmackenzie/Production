@@ -20,7 +20,7 @@
 # field, so each takes it from its own base FCL's epilog. Adding a field key
 # here would silently move all of them. Do not add one for symmetry.
 #
-services.GeometryService.inputFile : "Offline/Mu2eG4/geom/geom_common_MDC2020.txt"
+services.GeometryService.inputFile : "Offline/GeometryService/geom/geom_common_MDC2020.txt"
 
 #include "Offline/CRVResponse/fcl/epilog_MDC2020_v01.fcl"
 #include "Offline/CRVReco/fcl/epilog_MDC2020_v01.fcl"

@@ -4,7 +4,7 @@
 # this script requires mu2etools and dhtools be setup --> additionally, population of the stops path requires a good token 
 # can run setup mu2etools, setup mu2efiletools, setup mu2ejobtools, and getToken to achieve the above
 #
-# Usage: ./Production/Scripts/generate_Primary.sh --primary CeEndpoint --campaign MDC2020 --pver v --sver p --type Muminus --njobs 1000 --events 4000 --pdg 11 --start 0 --end 110 --field Offline/Mu2eG4/geom/bfgeom_reco_altDS11_helical_v01.txt
+# Usage: ./Production/Scripts/generate_Primary.sh --primary CeEndpoint --campaign MDC2020 --pver v --sver p --type Muminus --njobs 1000 --events 4000 --pdg 11 --start 0 --end 110 --field Offline/GeometryService/geom/bfgeom_reco_altDS11_helical_v01.txt
 #
 # Note: User can omit flat (pdg, startmom and enedmom) arguments without issue. Field argument also generally will not be used
 # 
@@ -22,7 +22,7 @@ EVENTS="" # is the number of events/job
 # The following can be overridden if needed
 FLAT=""
 PDG=11 #is the pdgId of the particle to generate (for flat only)
-FIELD="Offline/Mu2eG4/geom/bfgeom_no_tsu_ps_v01.txt" #optional (for changing field map)
+FIELD="Offline/GeometryService/geom/bfgeom_no_tsu_ps_v01.txt" #optional (for changing field map)
 STARTMOM=0 # optional (for flat only)
 ENDMOM=110 # optional (for flat only)
 OWNER=mu2e

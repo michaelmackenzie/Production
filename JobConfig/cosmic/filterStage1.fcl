@@ -58,4 +58,4 @@ services.SeedService.baseSeed: 658586250
 services.TFileService : { fileName : "nts.owner.filtered-s1.version.sequencer.root" }
 
 # Override geometry file
-services.GeometryService.inputFile : "Offline/Mu2eG4/geom/geom_common_crv_v07.txt"
+services.GeometryService.inputFile : "Offline/GeometryService/geom/geom_common_crv_v07.txt"

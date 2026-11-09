@@ -1,6 +1,6 @@
 # Epilog for Run 1B POT beam jobs
 # Run 1B: DS field off (no solenoid map)
-services.GeometryService.bFieldFile: "Offline/Mu2eG4/geom/bfgeom_DSOff.txt"
+services.GeometryService.bFieldFile: "Offline/GeometryService/geom/bfgeom_DSOff.txt"
 
 # Neutron cut: kinetic energy + PDG 2112 (neutron)
 physics.producers.g4run.Mu2eG4CommonCut.pars[2]: {

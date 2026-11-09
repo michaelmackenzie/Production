@@ -16,7 +16,7 @@ physics.EndPath : [ @sequence::Reconstruction.NoFieldEndSequence, KinematicLineO
 physics.trigger_paths : [ RecoPath ]
 physics.end_paths : [ EndPath ]
 physics.analyzers.KLCompressionCheck.SelectEvents : [ "RecoPath" ]
-services.GeometryService.bFieldFile: "Offline/Mu2eG4/geom/bfgeom_no_field.txt"
+services.GeometryService.bFieldFile: "Offline/GeometryService/geom/bfgeom_no_field.txt"
 
 # final config
 #include "Production/JobConfig/reco/NoPileup_epilog.fcl"
