@@ -2,10 +2,10 @@
 # MC version of regrowKL
 #
 #include "Production/JobConfig/reco/regrowKL.fcl"
-physics.producers.RegrowKL.ProduceParentAssns : true
+physics.producers.RegrowKL.ProduceParentPtrs : true
 physics.producers.RegrowKLMC : {
   @table::RecoMC.RegrowKalSeedMCAssns
-  KalSeedParentAssns : "RegrowKL"
+  RegrownKalSeeds : "RegrowKL"
   KalSeedMCAssns : "SelectReco"
   CopyKalSeedMCs : false
 }

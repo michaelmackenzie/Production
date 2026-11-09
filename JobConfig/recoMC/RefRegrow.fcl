@@ -47,7 +47,7 @@ physics.filters : {
       @table::Mu2eKinKal.LHDRIFTXTRAP
       BackToTracker : true
     }
-    ProduceParentAssns : true
+    ProduceParentPtrs : true
     KalSeedPtrCollection : Reflecte
     ComboHitCollection : RegrowSH
     MustRegrow : "All"
@@ -59,7 +59,7 @@ physics.filters : {
       @table::Mu2eKinKal.LHDRIFTXTRAP
       BackToTracker : true
     }
-    ProduceParentAssns : true
+    ProduceParentPtrs : true
     KalSeedPtrCollection : Reflectmu
     ComboHitCollection : RegrowSH
     MustRegrow : "All"
@@ -69,14 +69,14 @@ physics.filters : {
 physics.producers : {
   RegrowKKeMC : {
     @table::RecoMC.RegrowKalSeedMCAssns
-    KalSeedParentAssns : "RegrowKKe"
+    RegrownKalSeeds : "RegrowKKe"
     KalSeedMCAssns : "SelectReco"
     CopyKalSeedMCs : true
   }
 
   RegrowKKmuMC : {
     @table::RecoMC.RegrowKalSeedMCAssns
-    KalSeedParentAssns : "RegrowKKmu"
+    RegrownKalSeeds : "RegrowKKmu"
     KalSeedMCAssns : "SelectReco"
     CopyKalSeedMCs : true
   }

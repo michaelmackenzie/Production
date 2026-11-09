@@ -2,10 +2,10 @@
 # MC version of regrowLH
 #
 #include "Production/JobConfig/reco/regrowLH.fcl"
-physics.filters.RegrowLH.ProduceParentAssns : true
+physics.filters.RegrowLH.ProduceParentPtrs : true
 physics.producers.RegrowLHMC : {
   @table::RecoMC.RegrowKalSeedMCAssns
-  KalSeedParentAssns : "RegrowLH"
+  RegrownKalSeeds : "RegrowLH"
   KalSeedMCAssns : "SelectReco"
   CopyKalSeedMCs : false
 }

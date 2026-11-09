@@ -4,17 +4,17 @@
 #include "Production/JobConfig/recoMC/prolog.fcl"
 #include "Production/JobConfig/reco/RefExtrapSelect.fcl"
 #
-physics.filters.RegrowKKe.ProduceParentAssns: true
-physics.filters.RegrowKKmu.ProduceParentAssns: true
+physics.filters.RegrowKKe.ProduceParentPtrs: true
+physics.filters.RegrowKKmu.ProduceParentPtrs: true
 physics.producers.RegrowKKeMC : {
   @table::RecoMC.RegrowKalSeedMCAssns
-  KalSeedParentAssns : "RegrowKKe"
+  RegrownKalSeeds : "RegrowKKe"
   KalSeedMCAssns : "SelectReco"
   CopyKalSeedMCs : true
 }
 physics.producers.RegrowKKmuMC : {
   @table::RecoMC.RegrowKalSeedMCAssns
-  KalSeedParentAssns : "RegrowKKmu"
+  RegrownKalSeeds : "RegrowKKmu"
   KalSeedMCAssns : "SelectReco"
   CopyKalSeedMCs : true
 }
