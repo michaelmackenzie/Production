@@ -2,5 +2,12 @@
 # MC version of regrowKL
 #
 #include "Production/JobConfig/reco/regrowKL.fcl"
-Reconstruction.producers.RegrowKL.KalSeedMCAssns : "SelectReco"
+physics.producers.RegrowKL.ProduceParentAssns : true
+physics.producers.RegrowKLMC : {
+  @table::RecoMC.RegrowKalSeedMCAssns
+  KalSeedParentAssns : "RegrowKL"
+  KalSeedMCAssns : "SelectReco"
+  CopyKalSeedMCs : false
+}
+physics.RegrowPath : [ RegrowSH, RegrowKL, RegrowKLMC ]
 outputs.RegrowOutput.fileName: "mcs.owner.RegrowKL.version.sequencer.art"

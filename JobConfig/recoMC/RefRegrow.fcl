@@ -47,8 +47,7 @@ physics.filters : {
       @table::Mu2eKinKal.LHDRIFTXTRAP
       BackToTracker : true
     }
-    KalSeedMCAssns : "SelectReco"
-    CopyKalSeedMCs : true
+    ProduceParentAssns : true
     KalSeedPtrCollection : Reflecte
     ComboHitCollection : RegrowSH
     MustRegrow : "All"
@@ -60,8 +59,7 @@ physics.filters : {
       @table::Mu2eKinKal.LHDRIFTXTRAP
       BackToTracker : true
     }
-    KalSeedMCAssns : "SelectReco"
-    CopyKalSeedMCs : true
+    ProduceParentAssns : true
     KalSeedPtrCollection : Reflectmu
     ComboHitCollection : RegrowSH
     MustRegrow : "All"
@@ -69,6 +67,20 @@ physics.filters : {
 }
 
 physics.producers : {
+  RegrowKKeMC : {
+    @table::RecoMC.RegrowKalSeedMCAssns
+    KalSeedParentAssns : "RegrowKKe"
+    KalSeedMCAssns : "SelectReco"
+    CopyKalSeedMCs : true
+  }
+
+  RegrowKKmuMC : {
+    @table::RecoMC.RegrowKalSeedMCAssns
+    KalSeedParentAssns : "RegrowKKmu"
+    KalSeedMCAssns : "SelectReco"
+    CopyKalSeedMCs : true
+  }
+
   RegrowSH : {
     @table::TrkHitReco.makeSH
     StrawDigiCollectionTag  : "SelectReco"
@@ -107,8 +119,8 @@ physics.producers : {
   }
 }
 
-physics.RePath : [ eidsel, Reflecte, RegrowSH, RegrowKKe, RegrowReflecte ]
-physics.RmuPath : [ eidsel, Reflectmu, RegrowSH, RegrowKKmu, RegrowReflectmu ]
+physics.RePath : [ eidsel, Reflecte, RegrowSH, RegrowKKe, RegrowKKeMC, RegrowReflecte ]
+physics.RmuPath : [ eidsel, Reflectmu, RegrowSH, RegrowKKmu, RegrowKKmuMC, RegrowReflectmu ]
 
 physics.trigger_paths : [ RePath, RmuPath ]
 

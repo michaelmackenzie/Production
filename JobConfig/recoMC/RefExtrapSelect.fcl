@@ -4,10 +4,22 @@
 #include "Production/JobConfig/recoMC/prolog.fcl"
 #include "Production/JobConfig/reco/RefExtrapSelect.fcl"
 #
-physics.filters.RegrowKKe.CopyKalSeedMCs: true
-physics.filters.RegrowKKe.KalSeedMCAssns: "SelectReco"
-physics.filters.RegrowKKmu.CopyKalSeedMCs: true
-physics.filters.RegrowKKmu.KalSeedMCAssns: "SelectReco"
+physics.filters.RegrowKKe.ProduceParentAssns: true
+physics.filters.RegrowKKmu.ProduceParentAssns: true
+physics.producers.RegrowKKeMC : {
+  @table::RecoMC.RegrowKalSeedMCAssns
+  KalSeedParentAssns : "RegrowKKe"
+  KalSeedMCAssns : "SelectReco"
+  CopyKalSeedMCs : true
+}
+physics.producers.RegrowKKmuMC : {
+  @table::RecoMC.RegrowKalSeedMCAssns
+  KalSeedParentAssns : "RegrowKKmu"
+  KalSeedMCAssns : "SelectReco"
+  CopyKalSeedMCs : true
+}
+physics.RePath : [ RegrowSH, RegrowKKe, RegrowKKeMC, SelectReflecte ]
+physics.RmuPath : [ RegrowSH, RegrowKKmu, RegrowKKmuMC, SelectReflectmu ]
 
 outputs.RefOutpute.fileName: "mcs.user.RefExtrapSelecte.config.seq.art"
 outputs.RefOutpute.outputCommands: [

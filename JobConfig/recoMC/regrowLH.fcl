@@ -2,6 +2,12 @@
 # MC version of regrowLH
 #
 #include "Production/JobConfig/reco/regrowLH.fcl"
-physics.filters.RegrowLH.KalSeedMCAssns : "SelectReco"
-physics.filters.RegrowLH.CopyKalSeedMCs : false
+physics.filters.RegrowLH.ProduceParentAssns : true
+physics.producers.RegrowLHMC : {
+  @table::RecoMC.RegrowKalSeedMCAssns
+  KalSeedParentAssns : "RegrowLH"
+  KalSeedMCAssns : "SelectReco"
+  CopyKalSeedMCs : false
+}
+physics.RegrowPath : [ RegrowSH, RegrowLH, RegrowLHMC ]
 outputs.RegrowOutput.fileName: "mcs.owner.RegrowLH.version.sequencer.art"
