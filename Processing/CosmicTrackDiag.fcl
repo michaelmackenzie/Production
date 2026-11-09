@@ -3,6 +3,7 @@
 #include "Offline/fcl/standardServices.fcl"
 #include "Production/JobConfig/reco/prolog.fcl"
 #include "Offline/CosmicReco/fcl/prolog.fcl"
+#include "Offline/RecoMC/fcl/prolog.fcl"
 #
 process_name : cosmicdiag
 
@@ -20,6 +21,8 @@ physics :
   }
   analyzers: {
     @table::CosmicReco.analyzers
+    CosmicFitDisplay : { @table::RecoMC.analyzers.CosmicFitDisplay }
+    CosmicTrackDiag  : { @table::RecoMC.analyzers.CosmicTrackDiag }
   }
   RecoPath : [  ]
   EndPath : [ CosmicTrackDiag  ]
