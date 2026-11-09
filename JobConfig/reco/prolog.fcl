@@ -1,7 +1,9 @@
 #
 #  Prolog for production reconstruction jobs. This config covers only the parts that proces 'real' data products, not MC
 #
-#include "Production/JobConfig/digitize/prolog.fcl"
+#include "Production/JobConfig/common/productsProlog.fcl"
+#include "Offline/fcl/TrkCaloDt.fcl"
+#include "Offline/fcl/standardServices.fcl"
 #include "Offline/TrkHitReco/fcl/prolog.fcl"
 #include "Offline/TrkReco/fcl/prolog.fcl"
 #include "Offline/TrkPatRec/fcl/prolog.fcl"
@@ -321,8 +323,8 @@ Reconstruction : {
     "keep mu2e::ComboHitCollection_*_*_*"
   ]
   GeneralProducts : [
-    @sequence::Digitize.GeneralProducts,
-    @sequence::Digitize.TriggerProducts # not sure we want to keep these
+    @sequence::Products.General,
+    @sequence::Products.Trigger # not sure we want to keep these
   ]
   # TODO: add products from reconstruction-level estimates of PBI from tracker and calorimeter
 }

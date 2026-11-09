@@ -1,6 +1,7 @@
 #
 #  Prolog for production reconstruction jobs running on MC data
 #
+#include "Production/JobConfig/digitize/prolog.fcl"
 #include "Production/JobConfig/reco/prolog.fcl"
 #include "Offline/CommonMC/fcl/prolog.fcl"
 #include "Offline/RecoMC/fcl/prolog.fcl"

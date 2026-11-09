@@ -2,6 +2,7 @@
 # Prolog for digitizing detector steps
 #
 #include "Production/JobConfig/primary/prolog.fcl"
+#include "Production/JobConfig/common/productsProlog.fcl"
 #include "Offline/fcl/TrkCaloDt.fcl"
 #include "Offline/fcl/standardServices.fcl"
 #include "Offline/TrackerMC/fcl/prolog.fcl"
@@ -174,39 +175,11 @@ Digitize: {
   TriggerableTwoTrackSequence : [ TriggerableTwoTrackPrescale, TriggerableTwoTrack ]
   TriggerableCaloSequence : [ TriggerableCaloPrescale, TriggerableCalo ]
 
-  TriggerProducts : [
-    "keep art::TriggerResults_*_*_*",
-    "keep mu2e::EventHeader_*_*_*",
-    "keep mu2e::CaloClusters_*_*_*",
-    "keep mu2e::TriggerInfo_*_*_*",
-    "keep mu2e::TriggerInfoCollection_*_*_*",
-    "keep mu2e::HelixSeed*_Trig*Merger*_*_*",
-    "keep mu2e::HelixSeed*Assns_Trig*_*_*",
-    "keep mu2e::TimeClusters_Trig*Merger*_*_*",
-    "keep mu2e::KalSeeds_Trig*_*_*",
-    "keep mu2e::KalSeeds_TT*_*_*",
-    "keep mu2e::KalSeedMCs_Trig*KSFMC_*_*",
-    "keep mu2e::KalSeedmu2e::KalSeedMCvoidart::Assns_Trig*KSFMC_*_*",
-    "keep mu2e::RecoCount_Trig*KSFMC_*_*",
-    "keep mu2e::IntensityInfo*_CaloHitMakerFast_*_*",
-    "keep mu2e::IntensityInfo*_Trig*_*_*",
-    "keep mu2e::IntensityInfo*_TT*_*_*",
-    "keep mu2e::IntensityInfo*_LumiBuffer_*_*",
-    "keep mu2e::*FilterFraction_*_*_*"
-  ]
+  TriggerProducts : @local::Products.Trigger
     #    "keep mu2e::SimParticlemv_compressDetStepMCs_*_*",
     #"keep mu2e::GenParticles_compressDetStepMCs_*_*"
 
-  GeneralProducts : [
-    "keep mu2e::EventWindowMarker_*_*_*",
-    "keep mu2e::ProtonBunchTime_*_*_*",
-    # StageNormalization rides alongside the FilterFraction products -- it is
-    # not matched by the *FilterFraction pattern above, and an output that
-    # drops it loses the only in-file record of what the events represent.
-    # GeneralProducts is shared by the digitize and reco outputs, so keeping it
-    # here carries the primary's normalization all the way to rec/recoMC.
-    "keep mu2e::StageNormalization_*_*_*"
-  ]
+  GeneralProducts : @local::Products.General
   DigiProducts : [
     "keep mu2e::StrawDigis_makeSD_*_*",
     "keep mu2e::StrawDigiADCWaveforms_makeSD_*_*",
