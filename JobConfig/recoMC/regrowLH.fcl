@@ -4,7 +4,7 @@
 #include "Production/JobConfig/reco/regrowLH.fcl"
 physics.filters.RegrowLH.ProduceParentPtrs : true
 physics.producers.RegrowLHMC : {
-  @table::RecoMC.RegrowKalSeedMCAssns
+  module_type : RegrowKalSeedMCAssns
   RegrownKalSeeds : "RegrowLH"
   KalSeedMCAssns : "SelectReco"
   CopyKalSeedMCs : false

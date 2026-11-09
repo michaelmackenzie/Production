@@ -68,14 +68,14 @@ physics.filters : {
 
 physics.producers : {
   RegrowKKeMC : {
-    @table::RecoMC.RegrowKalSeedMCAssns
+    module_type : RegrowKalSeedMCAssns
     RegrownKalSeeds : "RegrowKKe"
     KalSeedMCAssns : "SelectReco"
     CopyKalSeedMCs : true
   }
 
   RegrowKKmuMC : {
-    @table::RecoMC.RegrowKalSeedMCAssns
+    module_type : RegrowKalSeedMCAssns
     RegrownKalSeeds : "RegrowKKmu"
     KalSeedMCAssns : "SelectReco"
     CopyKalSeedMCs : true

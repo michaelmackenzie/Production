@@ -7,13 +7,13 @@
 physics.filters.RegrowKKe.ProduceParentPtrs: true
 physics.filters.RegrowKKmu.ProduceParentPtrs: true
 physics.producers.RegrowKKeMC : {
-  @table::RecoMC.RegrowKalSeedMCAssns
+  module_type : RegrowKalSeedMCAssns
   RegrownKalSeeds : "RegrowKKe"
   KalSeedMCAssns : "SelectReco"
   CopyKalSeedMCs : true
 }
 physics.producers.RegrowKKmuMC : {
-  @table::RecoMC.RegrowKalSeedMCAssns
+  module_type : RegrowKalSeedMCAssns
   RegrownKalSeeds : "RegrowKKmu"
   KalSeedMCAssns : "SelectReco"
   CopyKalSeedMCs : true
