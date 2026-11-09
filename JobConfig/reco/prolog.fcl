@@ -11,7 +11,7 @@
 #include "Offline/CalPatRec/fcl/prolog.fcl"
 #include "Offline/CRVReco/fcl/prolog.fcl"
 #include "Offline/CosmicReco/fcl/prolog.fcl"
-#include "Offline/Filters/fcl/prolog.fcl"
+#include "Offline/FiltersMC/fcl/prolog.fcl"
 #
 BEGIN_PROLOG
 Reconstruction : {
