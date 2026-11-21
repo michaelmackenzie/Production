@@ -11,6 +11,12 @@
 #include "Offline/FiltersMC/fcl/prolog.fcl"
 #include "Offline/Compression/fcl/prolog.fcl"
 #include "Offline/CommonMC/fcl/prolog.fcl"
+# Trigger tuning for the Run 1A (reduced tracker) scenario. This MUST come before
+# trigProducers.fcl and trigFilters.fcl: run1a.fcl binds its values with @protect_ignore, so the
+# nominal (Run 2) defaults those files include are then ignored. Digitization and mixing share this
+# prolog, so both get the Run 1A trigger. To use the nominal trigger instead, include
+# mu2e-trig-config/core/conditions/run2.fcl or another scenario before this file.
+#include "mu2e-trig-config/core/conditions/run1a.fcl"
 #include "mu2e-trig-config/core/trigProducers.fcl"
 #include "mu2e-trig-config/core/trigFilters.fcl"
 #include "mu2e-trig-config/core/trigRecoSequences.fcl"
@@ -35,6 +41,9 @@ Digitize: {
     @table::CaloMC.producers
     @table::CrvDAQPackage.producers
     @table::TrigProducers.producers
+    # The trigger's EWMProducer decodes the CFO data, which simulation doesn't have. Keep the simulated
+    # event window marker, which also makes the EventHeader, under the label the trigger reads
+    EWMProducer : @local::CommonMC.DigiProducers.EWMProducer
     compressDigiMCs : {
       module_type : CompressDigiMCs
       strawDigiMCTag : @local::DigiCompressionTags.commonStrawDigiMCTag
@@ -201,6 +210,7 @@ Digitize: {
   Output : {
     module_type : RootOutput
     fileName    : "dig.owner.desc.version.sequencer.art"
+    compressionLevel : 505 # ZSTD level 5 (ROOT algorithm*100+level), as Reconstruction.Output; art's default is zlib level 7
   }
   #
   # trigger selections that can be used to finalize the triggerOutput selection, depending on digitization mode and source
@@ -225,8 +235,8 @@ Digitize.Outputs : {
   Output : @local::Digitize.Output
 }
 Digitize.EndPath : [ @sequence::Digitize.EndSequence, Output ]
-# override the trigger digitization sequence
-TrigRecoSequences.cfoDataGen : [ @sequence::Digitize.DigitizeSequence, ProcessCFOData ]
+# override the trigger digitization sequence; the simulated EWMProducer in it replaces the CFO decoding
+TrigRecoSequences.cfoDataGen : [ @sequence::Digitize.DigitizeSequence ]
 END_PROLOG
 # Trigger Sequences have to come after
 #include "mu2e-trig-config/core/trigSequences.fcl"

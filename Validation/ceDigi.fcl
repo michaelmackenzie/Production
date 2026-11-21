@@ -11,8 +11,7 @@ services.GeometryService.inputFile : "Offline/GeometryService/geom/geom_common_c
 # file produced by ceSteps.fcl
 source.fileNames : [ "dts.owner.ceSteps.dsconf.seq.art" ]
 
-outputs.TriggeredOutput.fileName : "dts.owner.ceDigi.dsconf.seq.art"
-outputs.TriggerableOutput.fileName : "/dev/null"
+outputs.Output.fileName : "dts.owner.ceDigi.dsconf.seq.art"
 #include "Production/Validation/database.fcl"
 #include "Offline/CRVResponse/fcl/epilog_run1a_v01.fcl"
 
