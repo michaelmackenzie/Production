@@ -19,8 +19,8 @@ echo ""
 
 echo "[2/3] Processing cosmic dataset for livetime values..."
 echo "   Input file: ${DTS}"
-echo "   Processing with FCL: Offline/Print/fcl/printCosmicLivetime.fcl"
-mu2e -c Offline/Print/fcl/printCosmicLivetime.fcl -S ${DTS} | grep 'Livetime:' | awk -F: '{print NR","$NF}' > ${TAG}.livetime
+echo "   Processing with FCL: Offline/PrintMC/fcl/printCosmicLivetime.fcl"
+mu2e -c Offline/PrintMC/fcl/printCosmicLivetime.fcl -S ${DTS} | grep 'Livetime:' | awk -F: '{print NR","$NF}' > ${TAG}.livetime
 echo "   ✓ Livetime values extracted"
 echo ""
 

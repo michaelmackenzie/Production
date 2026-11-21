@@ -89,7 +89,7 @@ echo "primaries=" ${RELEASE}${VERSION} >> ${TAG}.txt
 #echo "DIO_emin=" ${DEM_EMIN} >> ${TAG}.txt
 echo "muon stops= " ${STOPS} >> ${TAG}.txt
 
-mu2e -c Offline/Print/fcl/printCosmicLivetime.fcl -S ${COSMICS} | grep 'Livetime:' | awk -F: '{print $NF}' > ${COSMICS}.livetime
+mu2e -c Offline/PrintMC/fcl/printCosmicLivetime.fcl -S ${COSMICS} | grep 'Livetime:' | awk -F: '{print $NF}' > ${COSMICS}.livetime
 LIVETIME=$(awk '{sum += $1} END {print sum}' ${COSMICS}.livetime)
 # note new use of the cosmics as a whole, assuming everything is "onspill" and using the duty factor in POT only
 echo "onspilltime=" ${LIVETIME} >> ${TAG}.txt
